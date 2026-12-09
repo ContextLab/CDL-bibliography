@@ -1959,5 +1959,12 @@
   "date": "2026-11-18",
   "reason": "Citation key edited by hand",
   "commit": null
+ },
+ {
+  "old_key": "PolyEtal09",
+  "new_key": "PolyEtal09a",
+  "date": "2026-12-08",
+  "reason": "Accepted entry completion key plan",
+  "commit": null
  }
 ]
