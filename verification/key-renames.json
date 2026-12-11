@@ -1959,5 +1959,12 @@
   "date": "2026-11-18",
   "reason": "Citation key edited by hand",
   "commit": null
+ },
+ {
+  "old_key": "RasmWill06",
+  "new_key": "RasmWill05",
+  "date": "2026-12-11",
+  "reason": "Citation key edited by hand",
+  "commit": null
  }
 ]
